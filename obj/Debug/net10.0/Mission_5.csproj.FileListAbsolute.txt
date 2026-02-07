@@ -96,3 +96,4 @@
 /Users/luke/Documents/School/Winter 2026/Enterprise App Development/Mission #5/Mission_5/obj/Debug/net10.0/Mission_5.pdb
 /Users/luke/Documents/School/Winter 2026/Enterprise App Development/Mission #5/Mission_5/obj/Debug/net10.0/Mission_5.genruntimeconfig.cache
 /Users/luke/Documents/School/Winter 2026/Enterprise App Development/Mission #5/Mission_5/obj/Debug/net10.0/ref/Mission_5.dll
+/Users/luke/Documents/School/Winter 2026/Enterprise App Development/Mission #5/Mission_5/obj/Debug/net10.0/Mission_5.sourcelink.json
